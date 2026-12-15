@@ -183,7 +183,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .site-header.is-scrolled { border-bottom-color: var(--line-soft); box-shadow: 0 10px 30px -22px rgba(27, 43, 38, 0.45); background: rgba(251, 245, 236, 0.96); }
 .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h); }
 .logo { display: inline-flex; align-items: center; gap: 11px; flex: none; }
-.logo-mark { width: 40px; height: 40px; }
+.logo-mark { display: block; width: auto; height: 46px; max-width: 156px; object-fit: contain; }
 .logo-text { display: flex; flex-direction: column; line-height: 1; }
 .logo-text b { font-family: var(--font-d); font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em; }
 .logo-text i { font-style: normal; font-size: 0.6rem; font-weight: 800; letter-spacing: 0.34em; text-transform: uppercase; color: var(--muted); margin-top: 4px; padding-left: 2px; }
